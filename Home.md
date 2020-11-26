@@ -33,3 +33,4 @@ Assets内のScenesの中にあるBrightDayTestというSceneを開きます。
 1.
 2.
 3.
+### 今後実装予定の内容
