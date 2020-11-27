@@ -35,7 +35,7 @@ GameWindowのアスペクト比は**16:9**としています。
 
 1.**未解決**… Line Rendererの設定を見直します。
 
-2. **オブジェクトのAnimatorでWalkからIdleへのTransitionのHas Exit Timeにチェックを入れることで解決しました。**
+2.**オブジェクトのAnimatorでWalkからIdleへのTransitionのHas Exit Timeにチェックを入れることで解決しました。**
 
 3.**未解決**… ワイヤーが対象のオブジェクトに触れた時に動作するScriptの見直しと改良したコードを書き加える予定です。
 ### 今後実装予定の内容等
