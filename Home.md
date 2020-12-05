@@ -8,7 +8,7 @@
 
 GameWindowのアスペクト比は**16:9**としています。
 ### 操作方法
-このプロジェクトではゲームパッドでの操作を想定しています。
+このプロジェクトでは**ゲームパッド**での操作を想定しています。
 
 ***
 ![controller_w_xo](https://user-images.githubusercontent.com/72592489/100359491-f7e2bb80-303a-11eb-851a-a94efc254a6f.png)
