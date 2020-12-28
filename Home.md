@@ -46,6 +46,10 @@ GameWindowのアスペクト比は**16:9**としています。
 
 **解決**-**LBボタンではSpringJointの利用、RBボタンではプレイヤーのtransform.positionをLerp()を使って移動するようにしました。**
 
+### 習っていないシステムの利用部分
+***
+GameObjectのSetActiveの状態をif文の条件にするために**activeSelf**を扱いました。
+
 ### 今後実装予定の内容等
 ***
 * rayヒット時にレティクルの変化を追加
